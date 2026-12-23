@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "umh8707: interactive labs for natural products and sustainability in R&D (EMOTION Erasmus Mundus Master)"
+version: "1.0.0"
+date-released: "2026-12-23"
+doi: "10.5281/zenodo.25584074"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25584074"
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.25584075"
+    description: "Version 1.0.0"
+license: MIT
+url: "https://campusia-emotionmaster.github.io/umh8707/"
+repository-code: "https://github.com/campusia-emotionmaster/umh8707"
+authors:
+  - family-names: "Borrás Rocher"
+    given-names: "Fernando"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-5519-4573"
+  - family-names: "Pollastro"
+    given-names: "Federica"
+    affiliation: "Università del Piemonte Orientale"
+    orcid: "https://orcid.org/0000-0002-0949-2799"
+keywords:
+  - natural products
+  - extraction
+  - partition coefficient
+  - flash chromatography
+  - scale-up
+  - steam distillation
+  - E-factor
+  - green chemistry
+  - virtual laboratory
+  - adaptive learning
+  - AI tutor
+  - EMOTION Erasmus Mundus
